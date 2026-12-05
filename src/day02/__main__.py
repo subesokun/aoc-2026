@@ -38,7 +38,7 @@ def calculate_distance(program: str, waypoint_pattern: str = "roygbv") -> int:
     
     return total_distance
 
-def optimize_program(program: str, waypoint_pattern: str = "roygbv"):
+def optimize_program(program: str, waypoint_pattern: str = "roygbv") -> str:
     # Index program instructions and count occurences
     prog_instruction_dict: dict[str, ProgramInstruction] = {}
     for prog_instruction in program:
