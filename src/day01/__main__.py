@@ -10,15 +10,14 @@ class Container(TypedDict):
 
 
 def main() -> None:
+    """ https://adventofcode.com/2026/day/1 """
     print("Advent of Code 2026 - Day 01")
     base_path = dirname(__file__)
     # Loads the puzzle input located in the day's folder
     puzzle_input = puzzle_input_loader(abspath(join(base_path, "input.txt")))
     solve_puzzle(puzzle_input)
 
-def solve_puzzle(puzzle_input: str):
-    """ https://adventofcode.com/2026/day/1 """
-
+def solve_puzzle(puzzle_input: str) -> None:
     container_dict: dict[str, Container] = {}
     for container_id in puzzle_input.splitlines():
         item = container_dict.get(container_id)
